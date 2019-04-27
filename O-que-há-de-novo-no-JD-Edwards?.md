@@ -18,7 +18,7 @@ A trilha do conhecimento dessas novidades é extensa. Muitos não sabem por onde
 Abaixo, falarei um pouco das principais features disponibilizadas na versão 9.2.
 
 ## AIS - Aplication Interface Server
-Servidor de Interfaces. Acostumem-se a ouvirem falar desse componente da arquitetura do JDE. Através dele é possível criar uma série de formas de se comunicar com outros sistemas através de APIs REST (Temos um artigo sobre isso no nosso site. Acesse aqui)
+Servidor de Interfaces. Acostumem-se a ouvirem falar desse componente da arquitetura do JDE. Através dele é possível criar uma série de formas de se comunicar com outros sistemas através de APIs REST (Temos um artigo sobre isso no nosso site. [O que Signifia REST](https://github.com/fernandoluiz1988/Projects.wiki.git))
 
 ## Orchestrator
 
